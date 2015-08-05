@@ -14,7 +14,7 @@ Disagreement is no excuse for poor manners. We work together to resolve conflict
 
 We can all make mistakes; when we do, we take responsibility for them. If someone has been harmed or offended, we listen carefully and respectfully, and work to right the wrong.
 
-RULE FOUR: Be collaborative
+### RULE FOUR: Be collaborative
 
 Collaboration between teams that each have their own goal and vision is essential; for the whole to be more than the sum of its parts, each part must make an effort to understand the whole. Collaboration reduces redundancy and improves the quality of our work. Internally and externally, we celebrate good collaboration. We prefer to work transparently and involve interested parties as early as possible.
 
