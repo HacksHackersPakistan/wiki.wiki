@@ -10,13 +10,11 @@ This wiki will grow as the Pakistan Hacks/Hackers community expands.  We welcome
 
 # Checklist for setting up a new Hacks/Hackers Pakistan chapter
 
-1. Have you [learned what Hacks/Hackers Pakistan is](link)?
-2. Have you [read the Hacks/Hackers Charter](link) and the [communication strategy guide](link)?
-3. Have you elected [an executive committee of at least four people](link?
+1. Have you [learned what Hacks/Hackers Pakistan is](https://github.com/HacksHackersPakistan/wiki/wiki/About-Hacks-Hackers-Pakistan)?
+2. Have you [read the Hacks/Hackers Charter](https://github.com/HacksHackersPakistan/wiki/wiki/Hacks-Hackers-Charter)?
+3. Have you elected [an executive committee of at least four people](https://github.com/HacksHackersPakistan/wiki/wiki/Governance-protocols)?
 4. Do you have a local chapter champion?
-5. Have you contacted one of the regional Hacks/Hackers Pakistan community coordinators?
-6. Have you worked with Hacks/Hackers Africa to [create a Google Group mailing list](link) for the chapter?
-7. Have you selected/promoted a Twitter hashtag using the HH Pakistan format / template ie #hhPakistan for HH Pakistan?
-8. Have you read the [Hacks/Hackers Pakistan membership guidelines] (link) to learn how to create a good community around your chapter?
+5. Have you selected/promoted a Twitter hashtag using the HH Pakistan format / template ie #hhPakistan for HH Pakistan?
+8. Have you read the [Hacks/Hackers Pakistan membership guidelines](https://github.com/HacksHackersPakistan/wiki/wiki/Membership-guidelines) to learn how to create a good community around your chapter?
 
 Once you have completed all the steps, consult the [Hacks/Hackers sponsorship guidelines](link) to find out how you can apply for seed funding to help support your new chapter.
