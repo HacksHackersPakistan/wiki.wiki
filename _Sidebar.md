@@ -12,7 +12,7 @@
 **Additional Links**
 
    * [Hacks/Hackers USA](http://www.hackshackers.com/)<br/>
-   * [Hacks/Hackers Africa])https://www.facebook.com/HacksHackersAfrica?fref=ts)</br>
+   * [Hacks/Hackers Africa](https://www.facebook.com/HacksHackersAfrica?fref=ts)</br>
    * [Hacks/Hackers Latin America](http://hhlatam.org/en/)<br/>
    * [International Centre for Journalists](http://www.icfj.org/)<br/>
 
