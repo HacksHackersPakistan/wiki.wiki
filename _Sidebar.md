@@ -20,7 +20,7 @@
 
   1.  Founders:<br/>
       Shaheryar Popalzai<br/>
-      [Email](mailto:shaheryar.popalzai@gmail.com) Shaheryar, or follow him on [Twitter](https://twitter.com/spopalzai)
+      [Email](mailto:spopalzai@icfj.org) Shaheryar, or follow him on [Twitter](https://twitter.com/spopalzai)
 
       Rahma Mian<br/>
       [Email](mailto:rahma.muhammad@gmail.com ) Rahma, or follow her on [Twitter](https://twitter.com/RahmaMian)
