@@ -25,5 +25,14 @@
       Rahma Mian<br/>
       [Email](mailto:rahma.muhammad@gmail.com ) Rahma, or follow her on [Twitter](https://twitter.com/RahmaMian)
 
+  2.  Hacks/Hackers Islamabad:<br/>
+      Basit Anwer [Chapter chairman]
+      [Email](mailto:anwer.basit@gmail.com) Basit, or follow him on [Twitter](https://twitter.com/basit_anwer)
 
-  2. [Hacks/Hackers Pakistan](https://www.facebook.com/HacksHackersPakistan?fref=ts)
+      Moiz Rauf Kayani
+      [Email](mailto:moizrk@gmail.com) Moiz, or follow him on [Twitter](https://twitter.com/moiz_rauf)
+
+      Syed Talal
+      [Email](mailto:syetalal@gmail.com) Talal, or follow him on [Twitter](https://twitter.com/syetalal)
+
+  3.  [Hacks/Hackers Pakistan](https://www.facebook.com/HacksHackersPakistan?fref=ts)
